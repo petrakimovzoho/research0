@@ -1,0 +1,13 @@
+{
+  "id": "k08",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 1100,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The wishlist object is not accurate: the character is wearing roller skates/inline skates with visible wheels rather than ice skates with blades."
+    ],
+    "fix": "Replace the wheeled skates with proper ice skates featuring ice blades, matching the winter/ice setting while keeping the same illustration style."
+  }
+}

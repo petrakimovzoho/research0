@@ -1,0 +1,11 @@
+{
+  "id": "k49",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1471,
+  "tokens_out": 145,
+  "review": {
+    "verdict": "PASS",
+    "reasons": [],
+    "fix": ""
+  }
+}

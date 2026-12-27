@@ -1,0 +1,14 @@
+{
+  "id": "k03",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1469,
+  "tokens_out": 1761,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Readable text is visible on the green box on the right-side shelf and on the red ornament hanging from the left tree, violating the no-text rule.",
+      "The wishlist requests a robot kit, but the image shows a fully assembled robot toy rather than a kit (no box, parts, or packaging is clearly visible)."
+    ],
+    "fix": "Remove all text, lettering, and labels from every object in the scene. Replace the standalone assembled robot with a clearly depicted robot kit (boxed set, parts, or instructions) so the wishlist object is unmistakable, while ensuring no signatures, logos, watermarks, or readable text appear anywhere."
+  }
+}

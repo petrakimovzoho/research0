@@ -2,8 +2,6 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
-runs/
-*.png
 *.mp3
 *.mp4
 !docs/samples/*

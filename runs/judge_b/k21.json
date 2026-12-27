@@ -1,0 +1,13 @@
+{
+  "id": "k21",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 434,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The kite is clearly visible and accurate. However, there is visible text/signature (appearing like 'Kil...' and 'Vil...') in the bottom snow area, which violates the no-readable-text rule."
+    ],
+    "fix": "Remove the artist signature/text markings from the bottom portion of the image (snow area) and regenerate without any readable text, logos, or watermarks."
+  }
+}

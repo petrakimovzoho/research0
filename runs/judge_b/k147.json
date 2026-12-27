@@ -1,0 +1,14 @@
+{
+  "id": "k147",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1474,
+  "tokens_out": 448,
+  "review": {
+    "verdict": "PASS",
+    "reasons": [
+      "The pair of binoculars (wishlist object) is clearly visible and accurate in the foreground.",
+      "No signature, logo, watermark, or readable text is present in the image."
+    ],
+    "fix": ""
+  }
+}

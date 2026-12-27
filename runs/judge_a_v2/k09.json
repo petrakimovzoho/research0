@@ -1,0 +1,13 @@
+{
+  "id": "k09",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 700,
+  "tokens_out": 358,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A visible signature/watermark appears in the bottom right corner of the image."
+    ],
+    "fix": "Remove the signature or watermark from the bottom right corner so no readable text or artist marks remain."
+  }
+}

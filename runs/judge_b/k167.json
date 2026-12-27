@@ -1,0 +1,15 @@
+{
+  "id": "k167",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1471,
+  "tokens_out": 303,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The game console screen displays the readable text 'Nite'",
+      "There appears to be text on the gift tag/label in the upper right corner",
+      "There may be text on the manual/booklet on the floor"
+    ],
+    "fix": "Remove all readable text from the image, including text on the game console screen, any labels or tags, and printed materials on the floor. Replace with blank screens and unmarked surfaces."
+  }
+}

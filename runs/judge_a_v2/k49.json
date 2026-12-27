@@ -1,0 +1,13 @@
+{
+  "id": "k49",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 703,
+  "tokens_out": 283,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A signature is visible in the bottom right corner of the image."
+    ],
+    "fix": "Remove the artist signature/mark from the bottom right corner so no text remains in the illustration."
+  }
+}

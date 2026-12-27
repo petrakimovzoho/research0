@@ -1,0 +1,15 @@
+{
+  "id": "k78",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 664,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Artist signature/watermark visible in bottom right corner",
+      "Readable text/characters on robot's chest screen display",
+      "Possible readable text on the instruction booklet pages"
+    ],
+    "fix": "Remove the artist signature from the bottom right corner, remove or blur all readable text on the robot's chest screen, and ensure no legible text appears on the book pages or elsewhere in the image."
+  }
+}

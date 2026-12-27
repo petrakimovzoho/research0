@@ -1,0 +1,13 @@
+{
+  "id": "k60",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 701,
+  "tokens_out": 223,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration contains a visible \"Disney\" logo in the bottom right corner, which violates the requirement for no logos, signatures, watermarks, or readable text."
+    ],
+    "fix": "Remove the Disney logo from the bottom right corner so the image is clean of all text and branding."
+  }
+}

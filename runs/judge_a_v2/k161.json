@@ -1,0 +1,13 @@
+{
+  "id": "k161",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 701,
+  "tokens_out": 298,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A signature or artist mark is visible in the bottom right corner of the image."
+    ],
+    "fix": "Remove the signature/text in the bottom right corner while keeping the guitar and other elements intact."
+  }
+}

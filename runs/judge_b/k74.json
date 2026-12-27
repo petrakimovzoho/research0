@@ -1,0 +1,13 @@
+{
+  "id": "k74",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1472,
+  "tokens_out": 372,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A signature/watermark with readable text and numbers is visible in the bottom right corner of the image, violating the no-text requirement."
+    ],
+    "fix": "Remove the signature, watermark, and all readable text from the image, particularly in the bottom corners."
+  }
+}

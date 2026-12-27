@@ -1,0 +1,13 @@
+{
+  "id": "k174",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1471,
+  "tokens_out": 598,
+  "review": {
+    "verdict": "PASS",
+    "reasons": [
+      "The coding robot kit is clearly visible and accurate: a blue coding robot with a programming interface is shown being interacted with via a tablet by the child. No signatures, logos, watermarks, or readable text are present in the image."
+    ],
+    "fix": ""
+  }
+}

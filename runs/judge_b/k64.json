@@ -1,0 +1,15 @@
+{
+  "id": "k64",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 460,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "There is readable text/signature visible on the side of the crane body (yellow section) which appears to be a logo or artist signature",
+      "There appears to be a watermark or signature text at the bottom center of the image",
+      "The checklist explicitly prohibits any signature, logo, watermark, or readable text"
+    ],
+    "fix": "Remove all text, signatures, logos, and watermarks from the image. Specifically remove the text visible on the side of the yellow crane body and any text at the bottom of the image. Ensure the construction crane remains clearly visible but without any readable text elements."
+  }
+}

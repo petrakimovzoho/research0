@@ -1,0 +1,15 @@
+{
+  "id": "k10",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 701,
+  "tokens_out": 342,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "There is a visible signature/watermark in the bottom left corner",
+      "There is a visible signature/logo in the bottom right corner",
+      "Unwanted readable text/signatures violate the no-text requirement"
+    ],
+    "fix": "Remove all signatures, watermarks, logos, and readable text from the illustration, especially the text in both bottom corners, while keeping the open storybook clearly visible."
+  }
+}

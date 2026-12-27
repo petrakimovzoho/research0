@@ -1,0 +1,14 @@
+{
+  "id": "k193",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1472,
+  "tokens_out": 601,
+  "review": {
+    "verdict": "PASS",
+    "reasons": [
+      "The unicorn is clearly visible and accurately depicted as the requested wishlist object.",
+      "No signature, logo, watermark, or readable text is present in the image."
+    ],
+    "fix": ""
+  }
+}

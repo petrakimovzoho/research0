@@ -1,0 +1,14 @@
+{
+  "id": "k77",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1469,
+  "tokens_out": 587,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A visible signature/text appears at the bottom center of the image.",
+      "The requested wishlist object (a dollhouse) is not clearly visible; the image shows a full-sized decorated house rather than a dollhouse."
+    ],
+    "fix": "Remove all signatures, text, and watermarks from the image. Depict a clearly visible dollhouse (a miniature house for dolls) instead of or alongside the full-sized house, ensuring no readable text appears anywhere."
+  }
+}

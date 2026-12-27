@@ -1,0 +1,13 @@
+{
+  "id": "k01",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 700,
+  "tokens_out": 338,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "There is a visible artist signature (appears to be 'DSL') in the bottom right corner of the image, which violates the no signature/watermark rule."
+    ],
+    "fix": "Remove the signature in the bottom right corner while ensuring the telescope remains clearly visible and accurate."
+  }
+}

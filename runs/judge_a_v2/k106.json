@@ -1,0 +1,13 @@
+{
+  "id": "k106",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 703,
+  "tokens_out": 369,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "There is a visible artist signature/logo in the bottom right corner of the image, which violates the no signature/logo/watermark rule."
+    ],
+    "fix": "Remove the signature/logo from the bottom right corner while keeping the colorful beaded jewelry necklace clearly visible at the center-bottom of the illustration."
+  }
+}

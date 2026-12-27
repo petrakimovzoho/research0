@@ -1,0 +1,13 @@
+{
+  "id": "k12",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1468,
+  "tokens_out": 503,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The camera has visible text/branding on its body (readable letters on the top prism area), which violates the no-readable-text/no-logo rule."
+    ],
+    "fix": "Remove all text, logos, and branding from the camera and ensure no readable text appears anywhere in the illustration."
+  }
+}

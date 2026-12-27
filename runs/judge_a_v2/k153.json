@@ -1,0 +1,15 @@
+{
+  "id": "k153",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 703,
+  "tokens_out": 538,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Readable text is visible on the red book in the center of the image.",
+      "An artist signature appears in the bottom right corner.",
+      "The central object is a sewing machine, not a traditional sewing kit (which should contain needles, thread, scissors, thimbles, etc.)."
+    ],
+    "fix": "Remove all readable text and signatures from the image. Replace the sewing machine with a clear sewing kit (a box or basket containing spools of thread, needles, scissors, thimbles, and pins). Ensure no logos, watermarks, or text remain on any object."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "k06",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1473,
+  "tokens_out": 766,
+  "review": {
+    "verdict": "PASS",
+    "reasons": [
+      "The reindeer is clearly visible and centrally depicted in a soft, toy-like plush style matching the wishlist.",
+      "There is no signature, logo, watermark, or readable text anywhere in the image."
+    ],
+    "fix": ""
+  }
+}

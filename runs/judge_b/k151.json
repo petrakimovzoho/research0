@@ -1,0 +1,13 @@
+{
+  "id": "k151",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1472,
+  "tokens_out": 417,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Readable text 'Xara' and additional model text are visible on the handheld game console below the screen, violating the no readable text rule."
+    ],
+    "fix": "Remove all readable text, logos, and brand names from the handheld game console while keeping the device clearly visible."
+  }
+}

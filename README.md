@@ -111,7 +111,7 @@ Below are example pairs where **Baseline (A)** failed (`RETRY`) due to signature
 ### 1. Clone and set up the environment
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/petrakimovzoho/research0
 cd research0
 uv venv .venv
 source .venv/bin/activate

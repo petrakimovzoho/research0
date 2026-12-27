@@ -1,0 +1,13 @@
+{
+  "id": "k09",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1468,
+  "tokens_out": 579,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Readable text (letters and numbers such as I, E, P, S, 5, 1) is visible on the building blocks, violating the no readable text rule."
+    ],
+    "fix": "Remove all readable letters, numbers, and text from the building blocks while keeping them clearly recognizable as building blocks."
+  }
+}

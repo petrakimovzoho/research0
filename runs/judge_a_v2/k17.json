@@ -1,0 +1,14 @@
+{
+  "id": "k17",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 700,
+  "tokens_out": 244,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The drum is clearly visible and accurate.",
+      "There is a signature 'ESS 24' in the bottom right corner, which violates the no signature/watermark rule."
+    ],
+    "fix": "Remove the artist signature 'ESS 24' from the bottom right corner of the illustration."
+  }
+}

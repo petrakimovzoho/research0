@@ -1,0 +1,13 @@
+{
+  "id": "k147",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 706,
+  "tokens_out": 325,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The illustration contains a signature or text in the bottom right corner, which violates the requirement of no signature, logo, watermark, or readable text."
+    ],
+    "fix": "Remove the signature and any text from the bottom right corner of the image."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "k167",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 703,
+  "tokens_out": 478,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "A signature/logo/watermark is visible in the bottom right corner of the image.",
+      "The handheld game console displays readable text and markings (e.g., numbers/letters on the device face and side)."
+    ],
+    "fix": "Remove the artist signature/logo/watermark from the bottom right corner and eliminate all readable text from the handheld game console so it appears as a generic, text-free device."
+  }
+}

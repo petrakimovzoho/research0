@@ -1,0 +1,13 @@
+{
+  "id": "k154",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 750,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Readable text \"TINA\" is visible on the scrapbook in the foreground, violating the no-readable-text rule."
+    ],
+    "fix": "Remove all readable text from the image, including the name \\\"TINA\\\" and any writing on the scrapbook pages, while keeping the scrapbook clearly visible as the wishlist object."
+  }
+}

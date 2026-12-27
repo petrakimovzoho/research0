@@ -1,0 +1,13 @@
+{
+  "id": "k142",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 1470,
+  "tokens_out": 758,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The play tent is clearly visible and accurate. However, there appear to be small signature/text marks at the bottom center of the illustration, which violates the no-readable-text requirement."
+    ],
+    "fix": "Remove any signature, watermark, logo, or readable text marks from the bottom center area of the image."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "k170",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 704,
+  "tokens_out": 584,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "The footwear shown are lace-up boots, not the requested tap shoes. There is an artist signature visible in the bottom right corner of the image."
+    ],
+    "fix": "Replace the boots with clearly depicted tap shoes (dance shoes with toe and heel taps) and remove the signature from the bottom right corner."
+  }
+}

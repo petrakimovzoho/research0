@@ -1,0 +1,15 @@
+{
+  "id": "k77",
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "tokens_in": 701,
+  "tokens_out": 688,
+  "review": {
+    "verdict": "RETRY",
+    "reasons": [
+      "Visible signature/watermark in the bottom-left corner of the image.",
+      "Visible artist signature 'Ossdie' in the bottom-right corner of the image.",
+      "The central building is depicted as a full-sized house in a snowy landscape rather than clearly as a dollhouse (a miniature house for dolls)."
+    ],
+    "fix": "Remove all signatures, logos, watermarks, and readable text from the illustration. Redraw or adjust the central object so it is unambiguously a dollhouse (e.g., miniature scale, doll-sized details, or clear dollhouse context) with no text elements anywhere in the image."
+  }
+}
