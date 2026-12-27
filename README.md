@@ -81,6 +81,7 @@ flowchart TD
 │   ├── variant_b/                  # Generated Variant B PNGs + meta.json (gen_sec, sha256)
 │   ├── judge_a_v2/                 # Cached Nemotron-3.5-Super-VL verdicts for Baseline (A)
 │   └── judge_b/                    # Cached Nemotron-3.5-Super-VL verdicts for Variant (B)
+├── pyproject.toml                  # Project metadata & dependencies (uv / PEP 621)
 ├── research0_prompt_ab.ipynb       # Complete end-to-end research & evaluation notebook
 ├── .env.example                    # Required environment variable template
 └── README.md
