@@ -9,3 +9,6 @@ runs/
 !docs/samples/*
 *~
 .*~
+.python-version
+uv.lock
+main.py
